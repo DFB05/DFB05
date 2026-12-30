@@ -1,12 +1,13 @@
-# Roodney Felix Borges
+<p><img src="capa.png" alt="Roodney Felix Borges: automação, BI e ambientes de IA" width="100%"></p>
 
-Automação, BI e organização de ambientes de IA.
+Transformo rotina repetida em processo claro: automação, painéis de BI e ambientes de IA organizados para equipes.
 
-## Portfólio
+## Trabalho
 
-**[Casos e métodos](https://github.com/DFB05/casos-e-metodos)**: casos reais em
-versão anonimizada. Cada peça traz o problema, a decisão tomada e o método para
-reaproveitar.
+**[Casos e métodos](https://github.com/DFB05/casos-e-metodos)**: problemas reais, em versão anonimizada, com a decisão tomada e o método para reaproveitar.
+
+- [Versionador de telas](https://github.com/DFB05/casos-e-metodos/tree/main/casos/versionador-de-telas): versões numeradas de telas de trabalho, em PowerShell
+- [Consulta de descrições padrão](https://github.com/DFB05/casos-e-metodos/tree/main/casos/consulta-de-descricoes-padrao): lista com busca e cópia num clique, em HTML e JavaScript
 
 ## Como trabalho
 
